@@ -1,6 +1,6 @@
-# 🔍 SQL Murder Mystery — Practice & Solutions
+# SQL Murder Mystery — Practice & Solutions
 
-My queries and notes from solving the [SQL Murder Mystery](https://knightlab.com) in DBeaver.
+My queries and notes from solving the [SQL Murder Mystery](https://mystery.knightlab.com/) in DBeaver.
 
 ## 🗂️ Investigation Breakdown
 1. **[`01_witnesses.sql`](./01_witnesses.sql)** — Identification of the two key witnesses (Morty Schapiro and Annabel Miller).
